@@ -1,0 +1,3 @@
+---
+agent: graphql-resolver-generator
+---

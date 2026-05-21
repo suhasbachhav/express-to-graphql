@@ -1,0 +1,3 @@
+---
+agent: graphql-middleware-integrator
+---
